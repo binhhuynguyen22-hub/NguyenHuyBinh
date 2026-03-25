@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Danh sách phim muốn xem</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <h1>🎬 Danh sách phim muốn xem</h1>
+
+    <form id="movieForm">
+      <label>Tiêu đề phim</label>
+      <input type="text" id="title" placeholder="Nhập tên phim...">
+
+      <label>Lý do / Mô tả muốn xem</label>
+      <textarea id="description" placeholder="Vì sao bạn muốn xem phim này..."></textarea>
+
+      <div class="buttons">
+        <button type="submit">Lưu phim</button>
+        <button type="button" id="clearBtn">Xóa tất cả</button>
+      </div>
+    </form>
+
+    <h2>Danh sách của bạn (<span id="count">0</span>)</h2>
+
+    <div id="movieList"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
